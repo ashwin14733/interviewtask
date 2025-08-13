@@ -1,0 +1,26 @@
+{
+  "name": "languagekonnect-react",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-hot-toast": "2.4.1",
+    "react-router-dom": "6.26.2"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "4.3.1",
+    "vite": "^5.4.1"
+  },
+  "description": "- React Router pages:   - /            : Home with $19 Founder access CTA   - /checkout    : Calls backend /create-checkout-session and redirects to Stripe   - /profile     : Shows success toast on ?status=success   - /contest     : Upload video + live leaderboard (sortable + auto-refresh 5 min)   - /referral    : Raffle entry + copy/share referral   - /terms, /privacy : Static pages",
+  "main": "index.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
